@@ -1,0 +1,6 @@
+{
+  "name": "Your Dog Is Watching You — Doomenicoo",
+  "description": "صفحة هبوط احترافية لبيع كتاب Your Dog Is Watching You للكلب المحبوب دومينيكو بسعر 19 دولاراً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
